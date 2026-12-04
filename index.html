@@ -96,79 +96,46 @@
 
       <details class="topic-group" open>
         <summary class="topic">Optimization Theory in Deep Learning</summary>
-        <article class="paper representative has-figure">
-          <div class="paper-copy">
-            <p class="badge">Representative Publication</p>
-            <h4>Learn Your Own Thoughts: Abstract Token Curriculum</h4>
-            <p class="authors">Khashayar Gatmiry*, <b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, Parsa Mirtaheri*, Jason D. Lee, Nika Haghtalab, Emmanuel Abbe, Peter Bartlett</p>
-            <p class="venue">arXiv 2026</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2609.19717">arXiv</a></p>
-          </div>
-          <img class="paper-figure paper-figure-lg" src="assets/atc-curriculum.gif?v=2" alt="Abstract Token Curriculum: growing the curriculum one thought at a time.">
+        <article class="paper representative">
+          <p class="badge">Representative Publication</p>
+          <h4>Learn Your Own Thoughts: Abstract Token Curriculum</h4>
+          <p class="authors">Khashayar Gatmiry*, <b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, Parsa Mirtaheri*, Jason D. Lee, Nika Haghtalab, Emmanuel Abbe, Peter Bartlett</p>
+          <p class="venue">arXiv 2026</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2609.19717">arXiv</a></p>
         </article>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Harmonic Stability: Stationary Distributions of SGD beyond Lyapunov Stability</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, Pierfrancesco Beneventano*, Marc Walden, Molei Tao, Peter Bartlett, Bin Yu, Tomaso Poggio</p>
-            <p class="paper-links"><a href="https://drive.google.com/file/d/13O0vcYn94WXQMkDoG4o9XzKkOmIorM6K/view" target="_blank" rel="noopener">Preprint</a></p>
-          </div>
-          <a class="paper-figure-link" href="assets/harmonic-stability.png" target="_blank" rel="noopener"><img class="paper-figure" src="assets/harmonic-stability.png" alt="Step-size regimes for full-batch GD, SGD on a quadratic, and SGD beyond quadratics."></a>
+        <article class="paper">
+          <h4>Harmonic Stability: Stationary Distributions of SGD beyond Lyapunov Stability</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, Pierfrancesco Beneventano*, Marc Walden, Molei Tao, Peter Bartlett, Bin Yu, Tomaso Poggio</p>
+          <p class="paper-links"><a href="https://drive.google.com/file/d/13O0vcYn94WXQMkDoG4o9XzKkOmIorM6K/view" target="_blank" rel="noopener">Preprint</a></p>
         </article>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Variational Learning Finds Flatter Solutions at the Edge of Stability</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Bai Cong, Rio Yokota, Saiprasad Ravishankar, Rongrong Wang, Molei Tao, Mohammad Emtiyaz Khan, Thomas Möllenhoff</p>
-            <p class="venue">NeurIPS 2025, Spotlight, Top 3.1%</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2506.12903">arXiv</a></p>
-          </div>
-          <a class="paper-figure-link" href="assets/variational-flat-minima.png" target="_blank" rel="noopener"><img class="paper-figure" src="assets/variational-flat-minima.png" alt="Sharp posterior finds the sharp minimum; flat posterior finds the flatter minimum."></a>
+        <article class="paper">
+          <h4>Variational Learning Finds Flatter Solutions at the Edge of Stability</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Bai Cong, Rio Yokota, Saiprasad Ravishankar, Rongrong Wang, Molei Tao, Mohammad Emtiyaz Khan, Thomas Möllenhoff</p>
+          <p class="venue">NeurIPS 2025, Spotlight, Top 3.1%</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2506.12903">arXiv</a></p>
         </article>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Learning Dynamics of Deep Matrix Factorization Beyond the Edge of Stability</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, Soo Min Kwon*, Rongrong Wang, Saiprasad Ravishankar, Qing Qu</p>
-            <p class="venue">ICLR 2025</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2502.20531">arXiv</a> <span>|</span> <a href="https://www.mis.mpg.de/events/event/the-effect-of-low-rank-and-stochasticity-on-gradient-descent-at-the-edge-of-stability">Seminar talk at MPI-MIS</a></p>
-          </div>
-          <div class="paper-figures step-slider" data-lrs="0.029,0.0295,0.0299,0.03,0.031,0.03115,0.0312,0.0315,0.032,0.035,0.036,0.037,0.039,0.041,0.042">
-            <div class="paper-figures-row">
-              <figure>
-                <img class="paper-figure" data-kind="train" src="assets/dln/train_0.029.png" alt="Training loss at the selected step size.">
-                <figcaption>Training loss</figcaption>
-              </figure>
-              <figure>
-                <img class="paper-figure" data-kind="e2e" src="assets/dln/e2e_0.029.png" alt="End-to-end singular values at the selected step size.">
-                <figcaption>End-to-end singular values</figcaption>
-              </figure>
-            </div>
-            <label class="step-control">
-              <span>Step size &eta; = <output>0.029</output></span>
-              <input type="range" min="0" max="14" step="1" value="0" aria-label="Step size">
-            </label>
-          </div>
+        <article class="paper">
+          <h4>Learning Dynamics of Deep Matrix Factorization Beyond the Edge of Stability</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, Soo Min Kwon*, Rongrong Wang, Saiprasad Ravishankar, Qing Qu</p>
+          <p class="venue">ICLR 2025</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2502.20531">arXiv</a> <span>|</span> <a href="https://www.mis.mpg.de/events/event/the-effect-of-low-rank-and-stochasticity-on-gradient-descent-at-the-edge-of-stability">Seminar talk at MPI-MIS</a></p>
         </article>
       </details>
 
       <details class="topic-group" open>
         <summary class="topic">Implicit Regularization and Generalization</summary>
-        <article class="paper representative has-figure">
-          <div class="paper-copy">
-            <p class="badge">Representative Publication</p>
-            <h4>Hard Labels Sampled from Sparse Targets Mislead Rotation-Invariant Algorithms</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Bin Yu, Manfred Warmuth, Peter Bartlett</p>
-            <p class="venue">ICML 2026</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2603.20967">arXiv</a> <span>|</span> <a href="https://www.youtube.com/live/WY8vldQiUQ0">Manfred's Simons talk</a> <span>|</span> <a href="https://mwarmuth.bitbucket.io/last/cpal_presentation_final.pdf">Slides</a></p>
-          </div>
-          <a class="paper-figure-link" href="assets/hard-labels-trajectory.gif" target="_blank" rel="noopener"><img class="paper-figure" src="assets/hard-labels-trajectory.gif" alt="Training loss, validation loss, and active/inactive norm trajectory for single-layer and spindle models."></a>
+        <article class="paper representative">
+          <p class="badge">Representative Publication</p>
+          <h4>Hard Labels Sampled from Sparse Targets Mislead Rotation-Invariant Algorithms</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Bin Yu, Manfred Warmuth, Peter Bartlett</p>
+          <p class="venue">ICML 2026</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2603.20967">arXiv</a> <span>|</span> <a href="https://www.youtube.com/live/WY8vldQiUQ0">Manfred's Simons talk</a> <span>|</span> <a href="https://mwarmuth.bitbucket.io/last/cpal_presentation_final.pdf">Slides</a></p>
         </article>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Implicit Regularization in Heavy-ball Momentum Accelerated Stochastic Gradient Descent</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, He Lyu*, Xitong Zhang, Rongrong Wang</p>
-            <p class="venue">ICLR 2023, Spotlight, Top 5%</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2302.00849">arXiv</a> <span>|</span> <a href="https://iclr.cc/virtual/2023/session/13364">ICLR oral talk</a></p>
-          </div>
-          <a class="paper-figure-link" href="assets/momentum-igr.jpg" target="_blank" rel="noopener"><img class="paper-figure" src="assets/momentum-igr.jpg" alt="Implicit gradient regularization for SGD, GD, and their heavy-ball momentum variants."></a>
+        <article class="paper">
+          <h4>Implicit Regularization in Heavy-ball Momentum Accelerated Stochastic Gradient Descent</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh*</b>, He Lyu*, Xitong Zhang, Rongrong Wang</p>
+          <p class="venue">ICLR 2023, Spotlight, Top 5%</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2302.00849">arXiv</a> <span>|</span> <a href="https://iclr.cc/virtual/2023/session/13364">ICLR oral talk</a></p>
         </article>
         <article class="paper">
           <h4>Improving Generalization of Complex Models with Unbounded Loss Using PAC-Bayes Bounds</h4>
@@ -180,49 +147,32 @@
 
       <details class="topic-group" open>
         <summary class="topic">AI Safety and Mechanistic Interpretability</summary>
-        <article class="paper representative has-figure">
-          <div class="paper-copy">
-            <p class="badge">Representative Publication</p>
-            <h4>Blackwell-Guided Logit Search (BLS): Optimizing Multi-Turn Jailbreaks with Subliminal Steering</h4>
-            <p class="authors">Khashayar Gatmiry*, Timothy Nguyen*, Arhaan Garg*, <b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Emmanuel Abbe, Peter Bartlett, Bin Yu</p>
-            <p class="venue">Under submission</p>
-          </div>
-          <a class="paper-figure-link" href="assets/bls-subliminal-steering.jpg" target="_blank" rel="noopener"><img class="paper-figure" src="assets/bls-subliminal-steering.jpg" alt="Subliminal steering: BLS-selected sentences unrelated to the question shift the target model's answer from Boston to New Orleans."></a>
+        <article class="paper representative">
+          <p class="badge">Representative Publication</p>
+          <h4>Blackwell-Guided Logit Search (BLS): Optimizing Multi-Turn Jailbreaks with Subliminal Steering</h4>
+          <p class="authors">Khashayar Gatmiry*, Timothy Nguyen*, Arhaan Garg*, <b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Emmanuel Abbe, Peter Bartlett, Bin Yu</p>
+          <p class="venue">Under submission</p>
         </article>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Controlling Representation Sharing in Multilingual Transformers: A Mechanistic Study</h4>
-            <p class="authors">Jakob Heiss*, Gabriel Rogow-Patt*, Ritwik Shivnani*, Nell Chandran, Jingyi Ge, <b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Bin Yu</p>
-            <p class="venue">Under submission</p>
-          </div>
-          <a class="paper-figure-link" href="assets/multilingual-circuits.gif" target="_blank" rel="noopener"><img class="paper-figure" src="assets/multilingual-circuits.gif" alt="Hypothesized circuit backbone in frontier LLMs and the observed Fourier circuit in a multilingual modular addition model."></a>
+        <article class="paper">
+          <h4>Controlling Representation Sharing in Multilingual Transformers: A Mechanistic Study</h4>
+          <p class="authors">Jakob Heiss*, Gabriel Rogow-Patt*, Ritwik Shivnani*, Nell Chandran, Jingyi Ge, <b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Bin Yu</p>
+          <p class="venue">Under submission</p>
         </article>
       </details>
 
       <details class="topic-group" open>
         <summary class="topic">Inverse Problems and Compressed Sensing</summary>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Optimal Eye Surgeon: Finding Image Priors through Sparse Generators at Initialization</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Xitong Zhang, Kenneth Sun, Qing Qu, Saiprasad Ravishankar, Rongrong Wang</p>
-            <p class="venue">ICML 2024</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2406.05288">arXiv</a></p>
-          </div>
-          <div class="paper-figures">
-            <div class="paper-figures-row">
-              <img class="paper-figure" src="assets/oes/butterfly.gif" alt="Image reconstruction with a transferred OES mask.">
-              <img class="paper-figure" src="assets/oes/powerpoint.gif" alt="Image reconstruction with a transferred OES mask on a second image.">
-            </div>
-          </div>
+        <article class="paper">
+          <h4>Optimal Eye Surgeon: Finding Image Priors through Sparse Generators at Initialization</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Xitong Zhang, Kenneth Sun, Qing Qu, Saiprasad Ravishankar, Rongrong Wang</p>
+          <p class="venue">ICML 2024</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2406.05288">arXiv</a></p>
         </article>
-        <article class="paper has-figure">
-          <div class="paper-copy">
-            <h4>Learning Sparsity Promoting Regularizers using Bilevel Optimization</h4>
-            <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Michael McCann, Madeline Mitchell, Saiprasad Ravishankar</p>
-            <p class="venue">SIAM Journal on Imaging Sciences, 2024</p>
-            <p class="paper-links"><a href="https://arxiv.org/abs/2207.08939">arXiv</a></p>
-          </div>
-          <a class="paper-figure-link" href="assets/sparsity-regularizers.gif" target="_blank" rel="noopener"><img class="paper-figure" src="assets/sparsity-regularizers.gif" alt="Training pairs of TV-sparse and DCT-sparse signals, with learned and analytical sparsifying transforms."></a>
+        <article class="paper">
+          <h4>Learning Sparsity Promoting Regularizers using Bilevel Optimization</h4>
+          <p class="authors"><b class="me" style="font-weight:900; color:#ffffff;">Avrajit Ghosh</b>, Michael McCann, Madeline Mitchell, Saiprasad Ravishankar</p>
+          <p class="venue">SIAM Journal on Imaging Sciences, 2024</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2207.08939">arXiv</a></p>
         </article>
         <article class="paper">
           <h4>Understanding Untrained Deep Models for Inverse Problems: Algorithms and Theory</h4>
@@ -272,25 +222,5 @@
     </section>
 
   </main>
-  <script>
-    document.querySelectorAll('.step-slider').forEach((box) => {
-      const lrs = box.dataset.lrs.split(',');
-      const input = box.querySelector('input');
-      const out = box.querySelector('output');
-      const imgs = box.querySelectorAll('img[data-kind]');
-      lrs.forEach((lr) => imgs.forEach((img) => { new Image().src = `assets/dln/${img.dataset.kind}_${lr}.png`; }));
-      const show = (i) => {
-        input.value = i;
-        out.textContent = lrs[i];
-        imgs.forEach((img) => { img.src = `assets/dln/${img.dataset.kind}_${lrs[i]}.png`; });
-      };
-      let resumeAt = 0;
-      input.addEventListener('input', () => { show(Number(input.value)); resumeAt = Date.now() + 4000; });
-      setInterval(() => {
-        if (Date.now() < resumeAt) return;
-        show((Number(input.value) + 1) % lrs.length);
-      }, 900);
-    });
-  </script>
 </body>
 </html>
